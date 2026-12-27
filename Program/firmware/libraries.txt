@@ -1,0 +1,4 @@
+# Library untuk proyek Wokwi (tab Library Manager membaca file ini)
+DHT sensor library for ESPx
+MQTT
+ArduinoJson
