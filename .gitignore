@@ -1,0 +1,5 @@
+# Rahasia: jangan pernah di-commit
+firmware/secrets.h
+*.crt
+*.pem
+__pycache__/
