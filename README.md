@@ -3,7 +3,7 @@
 **Judul:** Evaluasi Kontrol Irigasi Hysteresis dan Keandalan Perintah MQTT QoS 0/1 pada Smart Greenhouse Tanaman Melon Berbasis ESP32
 
 **Kelompok:** 2 — Aditya Naufal, Diva Hersa, Shalvas Andaldo
-**Video demo:** https://github.com/andoetsa/smart-greenhouse-iot
+**Video demo:** https://youtu.be/H2jXUsBWbq8
 
 Sistem IoT end-to-end (Topik 2, jalur simulator Wokwi): ESP32 membaca DHT22 dan model kelembapan tanah, menjalankan kontrol pompa on/off dengan hysteresis 40/60% dan filter moving average, lalu berkomunikasi lewat MQTT/TLS dengan broker EMQX Cloud. Node-RED menyediakan dashboard, rule peringatan dengan debounce, deteksi offline, dan pencatatan CSV.
 
