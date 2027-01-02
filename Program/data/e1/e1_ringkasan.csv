@@ -1,0 +1,5 @@
+varian,nama,n_seed,rata2_switching_per_jam,sd,min,maks
+A,Ambang tunggal,5,207.6,11.24,195.0,224.0
+B,Ambang tunggal + filter,5,29.2,6.5,22.0,37.0
+C,Hysteresis,5,9.4,1.82,7.0,12.0
+D,Hysteresis + filter,5,2.0,0.0,2.0,2.0

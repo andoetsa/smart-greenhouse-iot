@@ -1,0 +1,21 @@
+seed,varian,nama,switching,switching_per_jam,pompa_on_persen
+1,A,Ambang tunggal,400,200.0,41.7
+1,B,Ambang tunggal + filter,66,33.0,41.4
+1,C,Hysteresis,18,9.0,36.8
+1,D,Hysteresis + filter,4,2.0,20.6
+2,A,Ambang tunggal,414,207.0,42.1
+2,B,Ambang tunggal + filter,44,22.0,41.7
+2,C,Hysteresis,20,10.0,47.8
+2,D,Hysteresis + filter,4,2.0,19.9
+3,A,Ambang tunggal,424,212.0,41.4
+3,B,Ambang tunggal + filter,74,37.0,41.2
+3,C,Hysteresis,24,12.0,45.6
+3,D,Hysteresis + filter,4,2.0,22.9
+4,A,Ambang tunggal,448,224.0,41.7
+4,B,Ambang tunggal + filter,62,31.0,42.3
+4,C,Hysteresis,18,9.0,54.6
+4,D,Hysteresis + filter,4,2.0,22.1
+5,A,Ambang tunggal,390,195.0,41.4
+5,B,Ambang tunggal + filter,46,23.0,41.4
+5,C,Hysteresis,14,7.0,44.5
+5,D,Hysteresis + filter,4,2.0,20.1
